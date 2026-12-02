@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:17-11-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,32 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360 and create a new design.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2. Select the XY Plane and start a new 2D sketch.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Draw the circular base using the Circle tool with an outer diameter of Ø2.73 inches.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+4. Create the central stem using the Circle tool and extrude it vertically to the given height of 1.22 inches.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Draw the bowl profile using the Arc tool with the specified radius of R7.2.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+6. Use the Revolve command to create the bowl-shaped upper portion around the central axis.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Create the inner hollow portion of the bowl using the Shell command.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+8. Join the bowl, stem and circular base using the Combine command.
 
-7.Use extrude option to convert 3D model from sketch
+9. Apply the required fillets and check the dimensions according to the front, side, top and isometric views.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+10. Save the completed 3D model in Autodesk Fusion 360.
 
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1200" height="896" alt="Gemini_Generated_Image_yjdgopyjdgopyjdg" src="https://github.com/user-attachments/assets/2196dd00-2535-4bc2-bb29-3b6cb98e59c3" />
 
 
 ## RESULT:
